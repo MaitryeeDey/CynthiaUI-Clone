@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "General Sans";
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+#main {
+  width: 100;
+  background-color: black;
+}
+#hero {
+  width: 100%;
+  height: 100vh;
+  color: #fff;
+  background-color: black;
+}
+
+#cursor {
+  height: 15px;
+  width: 15px;
+  background-color: white;
+  position: fixed;
+  border-radius: 100%;
+  transition: all ease 1000ms;
+}
+
+#nav {
+  width: 100%;
+  padding: 20px 40px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 15px;
+  font-weight: 900;
+}
+#nav a {
+  color: #fff;
+  text-decoration: none;
+}
+#heading h1 {
+  opacity: 0.6;
+  font-family: "General Sans Medium";
+  font-size: 10vw;
+  text-transform: uppercase;
+  font-weight: 900;
+  line-height: 1;
+  margin-left: 30px;
+}
+#heading {
+  margin-top: 50px;
+}
+#heading #secondh1 {
+  margin-left: 180px;
+}
+.blocktext {
+  width: fit-content;
+}
+.blocktext h5 {
+  text-align: right;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+#smallHeading {
+  padding-right: 30px;
+  margin-top: 100px;
+}
+#smallHeading h5 {
+  text-transform: uppercase;
+  text-align: right;
+  margin-top: 0.5vw;
+  font-size: 1.15vw;
+}
+#herofooter {
+  padding: 2vw;
+  position: absolute;
+  bottom: 3%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* background-color: black; */
+}
+#herofooter a {
+  color: #fff;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+#iconset {
+  display: flex;
+  gap: 5px;
+}
+#herofooter .circle {
+  background-color: #888;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#second {
+  width: 100%;
+  height: 100vh;
+  margin-top: 150px;
+  padding-right: 11vw;
+  color: #fff;
+  padding-left: 2.5vw;
+  /* background-color: black; */
+}
+.elim {
+  position: relative;
+  width: 100%;
+  padding: 4vw 1vw;
+  border-top: 1px solid #888;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.elim h1 {
+  text-transform: uppercase;
+  font-size: 7vw;
+  color: #888;
+}
+.elimLast{
+  border-bottom: 1px solid #888;
+}
+.elim img {
+  position: absolute;
+  z-index: 999;
+  height: 120%;
+}
